@@ -2,6 +2,18 @@
   "version": 1,
   "episodes": [
     {
+      "videoId": "QoRDAtJjPxc",
+      "title": "Con Sabor Argentino",
+      "programDate": "2026-12-20",
+      "youtubeUrl": "https://www.youtube.com/watch?v=QoRDAtJjPxc",
+      "thumbnailUrl": "https://i.ytimg.com/vi/QoRDAtJjPxc/maxresdefault.jpg",
+      "durationIso": "PT6H11M1S",
+      "description": "Programa en vivo destinado a la comunidad latina en Estados Unidos por Actualidad Radio 1040",
+      "publishedAt": "2026-12-20T22:30:28+00:00",
+      "sourceChannelId": "UCjRFHcYvGmwto_u8rtoTWzA",
+      "sourceChannelTitle": "MIArgentina USA"
+    },
+    {
       "videoId": "R8Tb2w6tXv0",
       "title": "Con Sabor Argentino",
       "programDate": "2026-12-13",

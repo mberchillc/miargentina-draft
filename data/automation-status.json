@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T11:21:35.991Z",
+  "updatedAt": "2026-12-21T22:01:26.318Z",
   "automations": [
     {
       "id": "con-sabor-argentino-weekly-feed",
@@ -13,11 +13,18 @@
         "time": "09:00",
         "timeZone": "America/New_York"
       },
-      "lastRunAt": "2026-12-15T11:21:35.991Z",
-      "nextRunAt": "2026-12-21T14:00:00.000Z",
+      "lastRunAt": "2026-12-21T22:01:26.318Z",
+      "nextRunAt": "2026-12-28T14:00:00.000Z",
       "lastResult": "episode_added",
-      "lastMessage": "Se publicó automáticamente la emisión del 2026-12-13.",
+      "lastMessage": "Se publicó automáticamente la emisión del 2026-12-20.",
       "records": [
+        {
+          "runAt": "2026-12-21T22:01:26.318Z",
+          "result": "episode_added",
+          "message": "Se publicó automáticamente la emisión del 2026-12-20.",
+          "videoId": "QoRDAtJjPxc",
+          "programDate": "2026-12-20"
+        },
         {
           "runAt": "2026-12-15T11:21:35.991Z",
           "result": "episode_added",
